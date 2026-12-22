@@ -16,9 +16,9 @@ The program can save up to 100 students. The data is lost when the program close
 |---|---|---|
 | `students.h` | The struct and the function declarations | Yll Ibrahimi |
 | `main.cpp` | The menu | Yll Ibrahimi |
-| `add_student.cpp` | Add a student | Student 2 |
-| `display_search.cpp` | Display all and search | Student 3 |
-| `edit_delete.cpp` | Edit and delete | Student 4 |
+| `add_student.cpp` | Add a student | Elion Zuzaku |
+| `display_search.cpp` | Display all and search | Rreze Uruqi |
+| `edit_delete.cpp` | Edit and delete | Elmira Selishta |
 
 ## How to run the project
 
