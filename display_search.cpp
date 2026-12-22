@@ -13,3 +13,21 @@ void displayCars(Car cars[], int count) {
 
     cout << "Free places: " << MAX - count << endl;
 }
+
+// Finds one car by plate and shows its details
+void searchCar(Car cars[], int count) {
+    string plate;
+    cout << "Enter plate to search: ";
+    getline(cin, plate);
+
+    int position = findCar(cars, count, plate);
+
+    if (position == -1) {
+        cout << "Car not found." << endl;
+    } else {
+        cout << "Car found:" << endl;
+        cout << "Plate: " << cars[position].plate << endl;
+        cout << "Owner: " << cars[position].owner << endl;
+        cout << "Came in at: " << cars[position].hourIn << ":00" << endl;
+    }
+}
