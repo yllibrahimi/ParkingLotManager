@@ -53,3 +53,7 @@ On Mac or Linux, run `./ParkingLotManager.exe`.
 4. Commit with a clear message: `git commit -m "feat: what you added"`
 5. Push the branch: `git push -u origin feature/your-feature`
 6. Open a Pull Request to `main`. Another team member reviews it before the merge.
+
+## Note
+
+A possible next step is to save the cars in a file, so the data is not lost when the program closes.
