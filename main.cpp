@@ -1,14 +1,13 @@
-#include "students.h"
+#include "parking.h"
 
 // Shows the menu options
 void showMenu() {
     cout << endl;
-    cout << "=== Student Management System ===" << endl;
-    cout << "1. Add student" << endl;
-    cout << "2. Display all students" << endl;
-    cout << "3. Search student by ID" << endl;
-    cout << "4. Edit student" << endl;
-    cout << "5. Delete student" << endl;
+    cout << "=== Parking Lot Manager ===" << endl;
+    cout << "1. Park a car" << endl;
+    cout << "2. Display all cars" << endl;
+    cout << "3. Search a car" << endl;
+    cout << "4. Car leaves and pays" << endl;
     cout << "0. Exit" << endl;
     cout << "Choose an option: ";
 }
@@ -30,10 +29,9 @@ int readNumber() {
 }
 
 int main() {
-    Student students[MAX];
-    int count = 0;   // how many students are saved now
+    Car cars[MAX];
+    int count = 0;   // how many cars are parked now
     int choice;
-    int id;
 
     do {
         showMenu();
@@ -41,25 +39,16 @@ int main() {
 
         switch (choice) {
             case 1:
-                addStudent(students, count);
+                parkCar(cars, count);
                 break;
             case 2:
-                displayAll(students, count);
+                displayCars(cars, count);
                 break;
             case 3:
-                cout << "Enter the ID to search: ";
-                id = readNumber();
-                searchByID(students, count, id);
+                searchCar(cars, count);
                 break;
             case 4:
-                cout << "Enter the ID to edit: ";
-                id = readNumber();
-                editStudent(students, count, id);
-                break;
-            case 5:
-                cout << "Enter the ID to delete: ";
-                id = readNumber();
-                deleteStudent(students, count, id);
+                leaveCar(cars, count);
                 break;
             case 0:
                 cout << "Goodbye!" << endl;
