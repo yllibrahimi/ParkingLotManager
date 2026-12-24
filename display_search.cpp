@@ -1,6 +1,6 @@
 #include "parking.h"
 
-// Shows all parked cars and the free places
+// Shfaq të gjitha veturat e parkuara dhe vendet e lira
 void displayCars(Car cars[], int count) {
     if (count == 0) {
         cout << "The parking lot is empty." << endl;
@@ -14,7 +14,7 @@ void displayCars(Car cars[], int count) {
     cout << "Free places: " << MAX - count << endl;
 }
 
-// Finds one car by plate and shows its details
+// Gjen një veturë sipas targës dhe shfaq të dhënat e saj
 void searchCar(Car cars[], int count) {
     string plate;
     cout << "Enter plate to search: ";
