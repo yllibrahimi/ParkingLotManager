@@ -1,6 +1,6 @@
 #include "parking.h"
 
-// Returns the position of the car in the array, or -1 if it is not there
+// Kthen pozitën e veturës në varg, ose -1 nëse nuk gjendet
 int findCar(Car cars[], int count, string plate) {
     for (int i = 0; i < count; i++) {
         if (cars[i].plate == plate) {
@@ -10,7 +10,7 @@ int findCar(Car cars[], int count, string plate) {
     return -1;
 }
 
-// Asks for the car's details and saves it in the array
+// Kërkon të dhënat e veturës dhe e ruan në varg
 void parkCar(Car cars[], int &count) {
     if (count == MAX) {
         cout << "The parking lot is full." << endl;
@@ -42,7 +42,7 @@ void parkCar(Car cars[], int &count) {
         return;
     }
 
-    cars[count] = c;   // save in the first free place
+    cars[count] = c;   // ruaje në vendin e parë të lirë
     count++;
     cout << "Car parked." << endl;
 }
