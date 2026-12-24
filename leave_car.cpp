@@ -1,19 +1,19 @@
 #include "parking.h"
 
-// Calculates how many hours the car must pay for
+// Llogarit për sa orë duhet të paguajë vetura
 int calculateHours(int hourIn, int hourOut) {
     int hours = hourOut - hourIn;
 
     if (hours < 0) {
-        hours = hours + 24;   // the car stayed past midnight
+        hours = hours + 24;   // vetura qëndroi pas mesnate
     }
     if (hours == 0) {
-        hours = 1;            // the minimum is one hour
+        hours = 1;            // minimumi është një orë
     }
     return hours;
 }
 
-// Shows the price and removes the car from the array
+// Shfaq çmimin dhe e heq veturën nga vargu
 void leaveCar(Car cars[], int &count) {
     string plate;
     cout << "Enter plate of the car that leaves: ";
@@ -36,7 +36,7 @@ void leaveCar(Car cars[], int &count) {
     cout << "Hours: " << hours << endl;
     cout << "To pay: " << hours * PRICE << " euro" << endl;
 
-    // move every car after this one a place to the left
+    // lëviz çdo veturë pas kësaj një vend majtas
     for (int i = position; i < count - 1; i++) {
         cars[i] = cars[i + 1];
     }
