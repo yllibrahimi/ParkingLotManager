@@ -13,7 +13,7 @@ int findCar(Car cars[], int count, string plate) {
 // Kërkon të dhënat e veturës dhe e ruan në varg
 void parkCar(Car cars[], int &count) {
     if (count == MAX) {
-        cout << "The parking lot is full." << endl;
+        cout << "Parkingu eshte plot." << endl;
         return;
     }
 
@@ -25,12 +25,12 @@ void parkCar(Car cars[], int &count) {
     getline(cin, c.owner);
 
     if (c.plate == "" || c.owner == "") {
-        cout << "Plate and owner cannot be empty." << endl;
+        cout << "Targa dhe pronari nuk mund te jene bosh." << endl;
         return;
     }
 
     if (findCar(cars, count, c.plate) != -1) {
-        cout << "This car is already parked." << endl;
+        cout << "Kjo veture eshte tashme e parkuar." << endl;
         return;
     }
 
@@ -38,11 +38,11 @@ void parkCar(Car cars[], int &count) {
     c.hourIn = readNumber();
 
     if (c.hourIn < 0 || c.hourIn > 23) {
-        cout << "The hour must be from 0 to 23." << endl;
+        cout << "Ora duhet te jete nga 0 deri ne 23." << endl;
         return;
     }
 
     cars[count] = c;   // ruaje në vendin e parë të lirë
     count++;
-    cout << "Car parked." << endl;
+    cout << "Vetura u parkua." << endl;
 }
