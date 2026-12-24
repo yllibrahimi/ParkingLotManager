@@ -3,13 +3,13 @@
 // Shfaq opsionet e menysë
 void showMenu() {
     cout << endl;
-    cout << "=== Parking Lot Manager ===" << endl;
-    cout << "1. Park a car" << endl;
-    cout << "2. Display all cars" << endl;
-    cout << "3. Search a car" << endl;
-    cout << "4. Car leaves and pays" << endl;
-    cout << "0. Exit" << endl;
-    cout << "Choose an option: ";
+    cout << "=== Menaxhimi i Parkingut ===" << endl;
+    cout << "1. Parko nje veture" << endl;
+    cout << "2. Shfaq te gjitha veturat" << endl;
+    cout << "3. Kerko nje veture" << endl;
+    cout << "4. Vetura del dhe paguan" << endl;
+    cout << "0. Dil" << endl;
+    cout << "Zgjidh nje opsion: ";
 }
 
 // Lexon një numër të plotë. Nëse përdoruesi shkruan shkronja, pyet përsëri.
@@ -20,7 +20,7 @@ int readNumber() {
     while (cin.fail() || cin.peek() != '\n') {
         cin.clear();             // heq gabimin
         cin.ignore(1000, '\n');  // fshin tekstin e gabuar
-        cout << "Please enter a number: ";
+        cout << "Ju lutem shkruani nje numer: ";
         cin >> number;
     }
 
@@ -51,10 +51,10 @@ int main() {
                 leaveCar(cars, count);
                 break;
             case 0:
-                cout << "Goodbye!" << endl;
+                cout << "Mirupafshim!" << endl;
                 break;
             default:
-                cout << "Wrong option. Try again." << endl;
+                cout << "Opsion i gabuar. Provo perseri." << endl;
         }
     } while (choice != 0);
 
