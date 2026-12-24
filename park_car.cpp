@@ -19,9 +19,9 @@ void parkCar(Car cars[], int &count) {
 
     Car c;
 
-    cout << "Enter plate (example 01-123-AB): ";
+    cout << "Shkruaj targen (shembull 01-123-AB): ";
     getline(cin, c.plate);
-    cout << "Enter owner: ";
+    cout << "Shkruaj pronarin: ";
     getline(cin, c.owner);
 
     if (c.plate == "" || c.owner == "") {
@@ -34,7 +34,7 @@ void parkCar(Car cars[], int &count) {
         return;
     }
 
-    cout << "Enter the hour it came in (0-23): ";
+    cout << "Shkruaj oren e hyrjes (0-23): ";
     c.hourIn = readNumber();
 
     if (c.hourIn < 0 || c.hourIn > 23) {
