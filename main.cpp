@@ -1,6 +1,6 @@
 #include "parking.h"
 
-// Shows the menu options
+// Shfaq opsionet e menysë
 void showMenu() {
     cout << endl;
     cout << "=== Parking Lot Manager ===" << endl;
@@ -12,25 +12,25 @@ void showMenu() {
     cout << "Choose an option: ";
 }
 
-// Reads a whole number. If the user types letters, it asks again.
+// Lexon një numër të plotë. Nëse përdoruesi shkruan shkronja, pyet përsëri.
 int readNumber() {
     int number;
     cin >> number;
 
     while (cin.fail() || cin.peek() != '\n') {
-        cin.clear();             // remove the error
-        cin.ignore(1000, '\n');  // throw away the wrong text
+        cin.clear();             // heq gabimin
+        cin.ignore(1000, '\n');  // fshin tekstin e gabuar
         cout << "Please enter a number: ";
         cin >> number;
     }
 
-    cin.ignore(1000, '\n');      // remove the Enter key left after the number
+    cin.ignore(1000, '\n');      // heq Enter-in që mbetet pas numrit
     return number;
 }
 
 int main() {
     Car cars[MAX];
-    int count = 0;   // how many cars are parked now
+    int count = 0;   // sa vetura janë të parkuara tani
     int choice;
 
     do {
