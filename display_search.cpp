@@ -3,15 +3,15 @@
 // Shfaq të gjitha veturat e parkuara dhe vendet e lira
 void displayCars(Car cars[], int count) {
     if (count == 0) {
-        cout << "The parking lot is empty." << endl;
+        cout << "Parkingu eshte bosh." << endl;
     }
 
     for (int i = 0; i < count; i++) {
         cout << i + 1 << ". " << cars[i].plate << " - " << cars[i].owner
-             << " - came in at " << cars[i].hourIn << ":00" << endl;
+             << " - hyri ne oren " << cars[i].hourIn << ":00" << endl;
     }
 
-    cout << "Free places: " << MAX - count << endl;
+    cout << "Vende te lira: " << MAX - count << endl;
 }
 
 // Gjen një veturë sipas targës dhe shfaq të dhënat e saj
