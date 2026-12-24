@@ -16,19 +16,19 @@ int calculateHours(int hourIn, int hourOut) {
 // Shfaq çmimin dhe e heq veturën nga vargu
 void leaveCar(Car cars[], int &count) {
     string plate;
-    cout << "Enter plate of the car that leaves: ";
+    cout << "Shkruaj targen e vetures qe del: ";
     getline(cin, plate);
 
     int position = findCar(cars, count, plate);
     if (position == -1) {
-        cout << "Car not found." << endl;
+        cout << "Vetura nuk u gjet." << endl;
         return;
     }
 
-    cout << "Enter the hour it leaves (0-23): ";
+    cout << "Shkruaj oren e daljes (0-23): ";
     int hourOut = readNumber();
     if (hourOut < 0 || hourOut > 23) {
-        cout << "The hour must be from 0 to 23." << endl;
+        cout << "Ora duhet te jete nga 0 deri ne 23." << endl;
         return;
     }
 
