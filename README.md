@@ -1,59 +1,59 @@
 # Parking Lot Manager
 
-A simple C++ console program for a small parking lot. It uses a struct and an array.
+Një program i thjeshtë në C++ për menaxhimin e një parkingu të vogël. Programi përdor një struct dhe një varg (array).
 
-## Features
+## Funksionet
 
-1. Park a car (plate, owner and hour)
-2. Display all cars and search by plate
-3. A car leaves: the program calculates the price and frees the place
+1. Parkimi i një veture (targa, pronari dhe ora)
+2. Shfaqja e të gjitha veturave dhe kërkimi sipas targës
+3. Dalja e veturës: programi llogarit çmimin dhe liron vendin
 
-The parking lot has 20 places and one hour costs 0.50 euro. A car can stay less than 24 hours. The data is lost when the program closes.
+Parkingu ka 20 vende dhe një orë kushton 0.50 euro. Një veturë mund të qëndrojë më pak se 24 orë. Të dhënat humbin kur mbyllet programi.
 
-## Files
+## Skedarët
 
-| File | What it does | Author |
+| Skedari | Çfarë bën | Autori |
 |---|---|---|
-| `parking.h` | The struct and the function declarations | Yll Ibrahimi |
-| `main.cpp` | The menu | Yll Ibrahimi |
-| `park_car.cpp` | Park a car | Elion Zuzaku |
-| `display_search.cpp` | Display all and search | Rreze Uruqi |
-| `leave_car.cpp` | Calculate the price and remove the car | Elmira Selishta |
+| `parking.h` | Struct-i dhe deklarimet e funksioneve | Yll Ibrahimi |
+| `main.cpp` | Menyja | Yll Ibrahimi |
+| `park_car.cpp` | Parkimi i një veture | Elion Zuzaku |
+| `display_search.cpp` | Shfaqja dhe kërkimi | Rreze Uruqi |
+| `leave_car.cpp` | Llogaritja e çmimit dhe largimi i veturës | Elmira Selishta |
 
-## How to run the project
+## Si të niset projekti
 
-You need Git and a C++ compiler (g++).
+Ju duhen Git dhe një kompajler për C++ (g++).
 
-1. Download the project:
+1. Shkarkoni projektin:
 
 ```
 git clone https://github.com/yllibrahimi/ParkingLotManager.git
 cd ParkingLotManager
 ```
 
-2. Compile all the files together:
+2. Kompajloni të gjithë skedarët së bashku:
 
 ```
 g++ main.cpp park_car.cpp display_search.cpp leave_car.cpp -o ParkingLotManager.exe
 ```
 
-3. Run it:
+3. Nisni programin:
 
 ```
 .\ParkingLotManager.exe
 ```
 
-On Mac or Linux, run `./ParkingLotManager.exe`.
+Në Mac ose Linux, përdorni `./ParkingLotManager.exe`.
 
-## How to contribute
+## Si të kontribuoni
 
-1. Update main: `git checkout main` and `git pull origin main`
-2. Create a branch: `git checkout -b feature/your-feature`
-3. Make your changes and test the program.
-4. Commit with a clear message: `git commit -m "feat: what you added"`
-5. Push the branch: `git push -u origin feature/your-feature`
-6. Open a Pull Request to `main`. Another team member reviews it before the merge.
+1. Përditësoni degën main: `git checkout main` dhe `git pull origin main`
+2. Krijoni një degë: `git checkout -b feature/your-feature`
+3. Bëni ndryshimet dhe testoni programin.
+4. Bëni commit me një mesazh të qartë: `git commit -m "feat: what you added"`
+5. Dërgoni degën në GitHub: `git push -u origin feature/your-feature`
+6. Hapni një Pull Request në `main`. Një anëtar tjetër i ekipit e rishikon para se të bashkohet.
 
-## Note
+## Shënim
 
-A possible next step is to save the cars in a file, so the data is not lost when the program closes.
+Një hap i mundshëm në të ardhmen është ruajtja e veturave në një skedar, që të dhënat të mos humbin kur mbyllet programi.
