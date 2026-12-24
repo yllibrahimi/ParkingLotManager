@@ -6,14 +6,14 @@
 
 using namespace std;
 
-const int MAX = 20;          // places in the parking lot
-const double PRICE = 0.50;   // price for one hour in euro
+const int MAX = 20;          // vendet në parking
+const double PRICE = 0.50;   // çmimi për një orë në euro
 
-// One parked car
+// Një veturë e parkuar
 struct Car {
     string plate;
     string owner;
-    int hourIn;   // hour when the car entered (0-23)
+    int hourIn;   // ora kur ka hyrë vetura (0-23)
 };
 
 // main.cpp (Yll)
