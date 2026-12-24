@@ -33,13 +33,13 @@ void leaveCar(Car cars[], int &count) {
     }
 
     int hours = calculateHours(cars[position].hourIn, hourOut);
-    cout << "Hours: " << hours << endl;
-    cout << "To pay: " << hours * PRICE << " euro" << endl;
+    cout << "Ore: " << hours << endl;
+    cout << "Per te paguar: " << hours * PRICE << " euro" << endl;
 
     // lëviz çdo veturë pas kësaj një vend majtas
     for (int i = position; i < count - 1; i++) {
         cars[i] = cars[i + 1];
     }
     count--;
-    cout << "The car left the parking lot." << endl;
+    cout << "Vetura doli nga parkingu." << endl;
 }
